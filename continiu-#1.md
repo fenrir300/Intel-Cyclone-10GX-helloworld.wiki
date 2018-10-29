@@ -19,3 +19,8 @@ opening screen
 fail
 
 ![](https://github.com/fenrir300/Intel-Cyclone-10GX-helloworld/blob/master/doc/images/Testing_JTAG_connection_to_Intel_FPGA.png)
+ 
+![](https://github.com/fenrir300/Intel-Cyclone-10GX-helloworld/blob/master/doc/images/Intel_Cyclon10.PNG)
+
+becaus it didin't know if it was neuer one or four models back and it do play safe didn't give you
+the opsion to chose waht it is. but it sayis unkown
