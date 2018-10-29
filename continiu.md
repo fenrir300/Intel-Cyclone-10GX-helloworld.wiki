@@ -1,0 +1,21 @@
+![](https://github.com/fenrir300/Intel-Cyclone-10GX-helloworld/blob/master/doc/images/New_Project_step4.png)
+
+us the right setings like cyclone 10 gx
+
+![](https://github.com/fenrir300/Intel-Cyclone-10GX-helloworld/blob/master/doc/images/New_Project_step5.png)
+
+finishing touch
+
+![](https://github.com/fenrir300/Intel-Cyclone-10GX-helloworld/blob/master/doc/images/New_Project_step6.png)
+
+open *Quartus prime pro*
+
+![](https://github.com/fenrir300/Intel-Cyclone-10GX-helloworld/blob/master/doc/images/New_Project_step6.png)
+
+opening screen
+
+![](https://github.com/fenrir300/Intel-Cyclone-10GX-helloworld/blob/master/doc/images/Quartus_Prime_Pro_open_screen.png)
+
+fail
+
+![](https://github.com/fenrir300/Intel-Cyclone-10GX-helloworld/blob/master/doc/images/Testing_JTAG_connection_to_Intel_FPGA.png)
