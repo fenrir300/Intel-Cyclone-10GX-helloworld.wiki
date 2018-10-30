@@ -18,7 +18,7 @@ then tip in the Host name(IP adress)
 
 and press open buton.stop!!!!
 
-don't press the open buton iff you  did not chang it do serial.
+don't press the open buton iff you did not chang the connection tipe do serial.
 
 ![](https://github.com/fenrir300/Intel-Cyclone-10GX-helloworld/blob/master/doc/images/putty%20correction.PNG)
 
