@@ -34,4 +34,4 @@ next tip shomthing in the terminal
 
 succses. becaus you can see the carhacters that you tip in the terminal, if ther is no respons then ther is some error.
 
-the echo loop test is a simpel test to sheck to test the serial. bord becaus you make a loop you ket the same signal back as you send in. its basiclie a loop becaus you take a cabel connect the second and third  pin and sent a signal that coms back. and wehn no signal echos back you know that you have the wrong serial bort.
+the echo loop test is a simpel test to sheck to test the uart serial bort. bord becaus you make a loop you ket the same signal back as you send in. its basiclie a loop becaus you take a cabel connect the second and third  pin and sent a signal that coms back. and wehn no signal echos back you know that you have the wrong serial bort.
