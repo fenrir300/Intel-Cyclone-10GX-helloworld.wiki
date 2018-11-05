@@ -1,4 +1,4 @@
-for hello-world testing from cyclon 10 gx. You need to do a echo respons test, do be sure that you can the respons
+for hello-world testing from cyclon 10 gx. You need to do a echo respons test, do be sure that you can  get the respons
 when you programm cyclon 10 gx to say hello-world.
 first you need to programm a loop into the 10 gx
 
