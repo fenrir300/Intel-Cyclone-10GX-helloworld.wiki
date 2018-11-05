@@ -23,6 +23,6 @@ fail
 ![](https://github.com/fenrir300/Intel-Cyclone-10GX-helloworld/blob/master/doc/images/Intel_Cyclon10.PNG)
 
 becaus it didin't know if it was newer one or four models back and it do play safe didn't give you
-the opsion to chose waht it is. but it sayis unkown. but after programming the pcb it found out waht it was.
+the opsion to chose waht it is. but it sayis unkown. but after programming the fpga it found out waht it was.
 
 ![](https://github.com/fenrir300/Intel-Cyclone-10GX-helloworld/blob/master/doc/images/funktioniert.PNG)
